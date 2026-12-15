@@ -1,4 +1,4 @@
-# Café Origen · Motor de Analítica (v1.0)
+# Café Origen · Motor de Analítica 
 
 Motor de analítica de ventas en JavaScript puro (Node.js) desarrollado por **Nodo Digital** para **Café Origen** (tostadora de café de especialidad en Medellín). Procesa el historial de ventas de tienda, ferias y pedidos en línea para responder métricas clave de negocio, generando reportes por consola para **100.000 registros en menos de 0,3 segundos** sin bases de datos ni dependencias externas.
 
@@ -18,7 +18,7 @@ node src/reporte.js
 # Reporte con 100.000 ventas sintéticas (rango válido: 1 a 5000000, solo dígitos)
 node src/reporte.js 100000
 
-Capacidades Analíticas
+##Capacidades Analíticas
 
 Pregunta de NegocioFunción(es) en analitica.js¿Cuánto se vendió, cuántas unidades y cuál fue la venta mayor?totalVendido, unidadesVendidas, ventaMayor¿Cuál es el ticket promedio por compra válida?ticketPromedio¿Cuánto se vendió por ciudad?ventasPorCiudad, totalPorCiudad¿Cuántas unidades y qué ingresos generó cada producto?unidadesPorProducto, topProductosPorValor¿Cuál fue el rendimiento de un día específico (incluso sin ventas)?ventasDelDia, resumenGeneral¿Qué clientes realizaron más de una compra?clientesRecurrentesMap, clientesRecurrentesSet¿Cuántas compras acumuló cada cliente?comprasPorCliente¿Cuál es el producto más vendido en cada ciudad?productoEstrellaPorCiudad¿Quién es el primer cliente con una sola compra (cupón de regreso)?primerClienteUnico¿Qué par de productos suma exactamente una tarjeta regalo ($ 87.000)?comboRegalo¿Qué par de productos se acerca más a un presupuesto sin excederlo?parMasCercano¿Cuál fue la mejor racha de 7 días consecutivos?
 
