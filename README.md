@@ -20,7 +20,21 @@ node src/reporte.js 100000
 
 ##Capacidades Analíticas
 
-Pregunta de NegocioFunción(es) en analitica.js¿Cuánto se vendió, cuántas unidades y cuál fue la venta mayor?totalVendido, unidadesVendidas, ventaMayor¿Cuál es el ticket promedio por compra válida?ticketPromedio¿Cuánto se vendió por ciudad?ventasPorCiudad, totalPorCiudad¿Cuántas unidades y qué ingresos generó cada producto?unidadesPorProducto, topProductosPorValor¿Cuál fue el rendimiento de un día específico (incluso sin ventas)?ventasDelDia, resumenGeneral¿Qué clientes realizaron más de una compra?clientesRecurrentesMap, clientesRecurrentesSet¿Cuántas compras acumuló cada cliente?comprasPorCliente¿Cuál es el producto más vendido en cada ciudad?productoEstrellaPorCiudad¿Quién es el primer cliente con una sola compra (cupón de regreso)?primerClienteUnico¿Qué par de productos suma exactamente una tarjeta regalo ($ 87.000)?comboRegalo¿Qué par de productos se acerca más a un presupuesto sin excederlo?parMasCercano¿Cuál fue la mejor racha de 7 días consecutivos?
+#Pregunta de Negocio Función(es) en
+
+analitica.js ¿Cuánto se vendió,
+cuántas unidades y cuál fue la venta mayor? totalVendido, unidadesVendidas, ventaMayor
+¿Cuál es el ticket promedio por compra válida? ticketPromedio
+¿Cuánto se vendió por ciudad? ventasPorCiudad, totalPorCiudad
+¿Cuántas unidades y qué ingresos generó cada producto?unidadesPorProducto, topProductosPorValor
+¿Cuál fue el rendimiento de un día específico (incluso sin ventas)?ventasDelDia, resumenGeneral
+¿Qué clientes realizaron más de una compra?clientesRecurrentesMap, clientesRecurrentesSet
+¿Cuántas compras acumuló cada cliente? comprasPorCliente
+¿Cuál es el producto más vendido en cada ciudad? productoEstrellaPorCiudad
+¿Quién es el primer cliente con una sola compra (cupón de regreso)? primerClienteUnico
+¿Qué par de productos suma exactamente una tarjeta regalo ($ 87.000)?comboRegalo
+¿Qué par de productos se acerca más a un presupuesto sin excederlo? parMasCercano
+
 
 
 cafe-origen-analitica/
