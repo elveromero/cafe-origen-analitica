@@ -12,24 +12,7 @@ Documento técnico para el marketplace. Describe cuánto trabajo y cuánta memor
 - **Lo que se paga a cambio:** memoria. Las tablas de `Set` y `Map` ocupan ≈ 14 a 20 MB con 1.000.000 de ventas, y el costo por venta de esas funciones sube cuando hay muchos clientes distintos (ver [Evidencia](#evidencia-de-la-optimización-día-3)).
 - Dos hallazgos que conviene conocer: con un catálogo de 8 productos, la fuerza bruta del combo de regalo es **más rápida** que la versión con `Map` (la optimización solo gana desde ≈ 50 productos), y la cadena de métodos (`totalCiudadCadena`) pide 115 MB extra con 1.000.000 de ventas frente a 3 MB de la de una pasada.
 
-## Convenciones
 
-- `n` = número de ventas. `c` = ciudades distintas, `p` = productos distintos, `k` = clientes distintos, `d` = ventas de un día, `m` = productos del catálogo, `D` = días del periodo.
-- **Tiempo:** cuánto crece el trabajo con `n`. **Espacio:** memoria adicional que reserva la función, sin contar los datos de entrada.
-- Se aplican las reglas de simplificación: se eliminan constantes y términos de menor orden (`O(4n) = O(n)`).
-- Las operaciones de `Set` y `Map` (`has`, `add`, `get`, `set`) cuestan O(1) en el caso promedio.
-- «Operaciones» = visitas a elementos + comparaciones, contadas con las versiones instrumentadas (`src/medir.js`).
-
-## Entorno de medición
-
-| Dato | Valor |
-|------|-------|
-| Node.js | v22.23.5 |
-| Equipo | Contenedor Linux con 1 CPU |
-| Datos | `generarVentas(n)`: ventas aleatorias, 5 productos, 4 ciudades, 30 días de septiembre, hasta `n/3` clientes distintos |
-| Estadística | Mediana de varias corridas tras calentamiento (una sola corrida en las mediciones de varios segundos) |
-
-**Variabilidad:** los tiempos cambian entre ejecuciones, a veces mucho. La misma medición de `clientesRecurrentes` con 100.000 ventas dio 59,0 s (Día 2) y 38,8 s (Día 3). Los milisegundos dependen del equipo; lo que debe repetirse en cualquier computador es la **proporción** entre tamaños y entre versiones, no el valor absoluto.
 
 ## Tabla de complejidad de todas las funciones
 
